@@ -14,7 +14,8 @@ where 9999 can be replaced with other port numbers.
 And then, in the remote machine, assuming that you have jupyter notebook setup:
 
 ```
-jupyter notebook --no-browser --port 8823 --ip 127.0.0.1
+jupyter notebook --no-browser --port 9999 --ip 127.0.0.1
 ```
+Change the `9999` to the corresponding port number when running ssh.
 
-Note that for window users the steps for running remote notebooks might be different.
+**Note** that for window users the steps for running remote notebooks might be different.
