@@ -1,4 +1,4 @@
-| Detector Name| XYZ | Alignment | Thickness|
+| Detector Name| Plane Center (XYZ [cm]) | Alignment | Thickness|
 | --- | --- | --- | ---|
 1  D0U | -0.834229 2.67894 594.582 | -0.00082 0.0076 -0.00547731 | 101.6 121.92 0.635 |
 2  D0Up | -0.791952 2.68951 595.218 | -0.00082 0.0076 -0.00547731 | 101.6 121.92 0.635 |
