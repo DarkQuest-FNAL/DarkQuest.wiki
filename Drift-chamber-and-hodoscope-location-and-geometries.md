@@ -1,4 +1,6 @@
-| Detector ID| Detector Name| Place X | Place Y| Place Z | AlignmentX | Y| Z | Thickness X| Y| Z|
+Unit in cm.
+
+| Detector ID| Detector Name| Place X | Place Y| Place Z | AlignmentX | Y| Z | Width X| Y| Z|
 | ---|---                      | ---| --- | --- | ---| ---| --- | ---| ---| ---|
 1|D0U|-0.834229|2.67894|594.582|-0.00082|0.0076|-0.00547731|101.6|121.92|0.635|
 2|D0Up|-0.791952|2.68951|595.218|-0.00082|0.0076|-0.00547731|101.6|121.92|0.635|
